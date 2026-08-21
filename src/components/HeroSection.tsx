@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function HeroSection() {
     return (
         <section className="bg-linear-to-br from-emerald-900 to-emerald-700">
@@ -10,10 +12,10 @@ export default function HeroSection() {
                 </div>
                 <div className="flex flex-col md:flex-row justify-center gap-8">
                     <div className="flex justify-center">
-                        <a href="#bonsai" className="inline-block bg-white hover:bg-stone-100 text-emerald-900 font-bold px-8 py-4 rounded-4xl shadow-md hover:shadow-xl transition-all">Visiter la pépinière</a>
+                        <Link href="#bonsai" className="inline-block bg-white hover:bg-stone-100 text-emerald-900 font-bold px-8 py-4 rounded-4xl shadow-md hover:shadow-xl transition-all">Visiter la pépinière</Link>
                     </div>
                     <div className="flex justify-center">
-                        <a href="#gite" className="inline-block border-2 border-white hover:bg-stone-100 text-white hover:text-emerald-900 font-bold px-8 py-4 rounded-4xl shadow-md hover:shadow-xl transition-all">Découvrir nos gîtes</a>
+                        <Link href="#gite" className="inline-block border-2 border-white hover:bg-stone-100 text-white hover:text-emerald-900 font-bold px-8 py-4 rounded-4xl shadow-md hover:shadow-xl transition-all">Découvrir nos gîtes</Link>
                     </div>
                 </div>
             </div>

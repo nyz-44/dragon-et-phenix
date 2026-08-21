@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function GiteSection() {
     return (
         <section id="gite" className="flex flex-col gap-y-12">
@@ -14,7 +16,7 @@ export default function GiteSection() {
                         <h3 className="text-xl font-bold text-emerald-900 mb-2">Asian Attitude</h3>
                         <p className="text-emerald-700 mb-4 grow">Gîte de 32m² • Studio tout confort en rez-de-chaussée entièrement rénové dans un corps de ferme • Ambiance calme &amp; asiatique.</p>
                         <div>
-                            <a href="https://www.airbnb.com/rooms/35535411" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</a>
+                            <Link href="https://www.airbnb.com/rooms/35535411" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</Link>
                         </div>
                     </div>
                 </div>
@@ -26,7 +28,7 @@ export default function GiteSection() {
                         <h3 className="text-xl font-bold text-emerald-900 mb-2">Printemps Vietnamien</h3>
                         <p className="text-emerald-700 mb-4 grow">Gîte de 50m² • Duplex tout confort entièrement rénové dans un corps de ferme • Ambiance calme &amp; asiatique.</p>
                         <div>
-                            <a href="https://www.airbnb.com/rooms/35537810" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</a>
+                            <Link href="https://www.airbnb.com/rooms/35537810" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</Link>
                         </div>
                     </div>
                 </div>
@@ -38,7 +40,7 @@ export default function GiteSection() {
                         <h3 className="text-xl font-bold text-emerald-900 mb-2">Rêve de Bambou</h3>
                         <p className="text-emerald-700 mb-4 grow">Gîte de 30m² • Studio tout confort en rez-de-chaussée entièrement rénové dans un corps de ferme • Ambiance calme & asiatique.</p>
                         <div>
-                            <a href="https://www.airbnb.com/rooms/50452892" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</a>
+                            <Link href="https://www.airbnb.com/rooms/50452892" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</Link>
                         </div>
                     </div>
                 </div>
@@ -50,7 +52,7 @@ export default function GiteSection() {
                         <h3 className="text-xl font-bold text-emerald-900 mb-2">Secret de Bali</h3>
                         <p className="text-emerald-700 mb-4 grow">Gîte de 90m² • Idéal pour 4 adultes &amp; 2 enfants • Logement tout confort entièrement rénové dans un corps de ferme • Ambiance calme &amp; asiatique.</p>
                         <div>
-                            <a href="https://www.airbnb.com/rooms/1224031761546322237" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</a>
+                            <Link href="https://www.airbnb.com/rooms/1224031761546322237" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-700 hover:bg-emerald-900 transition-colors text-white px-6 py-4 rounded-xl">Réserver sur Airbnb</Link>
                         </div>
                     </div>
                 </div>

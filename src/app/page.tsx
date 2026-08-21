@@ -1,4 +1,5 @@
 import BonsaiSection from "@/components/BonsaiSection";
+import Footer from "@/components/Footer";
 import GiteSection from "@/components/GiteSection";
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
@@ -14,11 +15,7 @@ export default function Home() {
                     <GiteSection />
                 </div>
             </main>
-            <footer className="bg-stone-900 text-stone-100">
-                <div className="max-w-7xl mx-auto py-8 text-center">
-                    <p>&copy; {new Date().getFullYear()} Dragon et Phénix. Tous droits réservés.</p>
-                </div>
-            </footer>
+            <Footer />
         </div>
     );
 }
